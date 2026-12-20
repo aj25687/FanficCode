@@ -15,6 +15,8 @@ import pandas as pd
 from playwright.sync_api import sync_playwright, Error as PlaywrightError, TimeoutError as PlaywrightTimeoutError
 from bs4 import BeautifulSoup
 
+print("If you want to access logged-in only or explicit/mature/unrated works, create a file titled ao3_cookie.txt and paste a session cookie in there.")
+
 
 # ============================================================
 # AO3 ENGAGEMENT / TEXTUAL FEATURE SAMPLER
@@ -585,6 +587,7 @@ def log_error(message, exception=None):
 # ============================================================
 
 def parse_cookie_string(cookie_str):
+
     """
     Parse a pasted cookie value in any of these forms:
       Cookie: name=value; other=value
