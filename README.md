@@ -1,6 +1,6 @@
 # FanficCode
 
-A Python and Zsh toolkit for collecting Archive of Our Own (AO3) metadata, sampling and cleaning datasets, running statistical/engagement analyses, and generating plots—alongside archival scraping iterations and a secondary library-data study. All personal files for this research project are in ResearchFiles. ALl files usuable for the general public are in UsableScripts. DO NOT touch anything in ResearchFiles. 
+A Python and Zsh toolkit for collecting Archive of Our Own (AO3) metadata, sampling and cleaning datasets, running statistical/engagement analyses, and generating plots—alongside archival scraping iterations and a secondary library-data study. All personal files for this research project are in ResearchFiles. ALL files usuable for the general public are in UsableScripts. DO NOT touch anything in ResearchFiles. 
 
 ## Repository Layout
 
