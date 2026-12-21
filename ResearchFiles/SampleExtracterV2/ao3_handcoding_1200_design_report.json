@@ -1,0 +1,171 @@
+{
+  "created_at_utc": "2026-12-21T04:08:57+00:00",
+  "input_files": [
+    "/Users/avantikajain/Code/FanficCode/ResearchFiles/SampleExtracterV2/ao3_results_hp.csv",
+    "/Users/avantikajain/Code/FanficCode/ResearchFiles/SampleExtracterV2/ao3_results_atla.csv",
+    "/Users/avantikajain/Code/FanficCode/ResearchFiles/SampleExtracterV2/ao3_results_arcane.csv"
+  ],
+  "eligible_frame_n": 51402,
+  "raw_input_rows": 66300,
+  "duplicate_work_ids_skipped": 1237,
+  "filters": {
+    "language": "English",
+    "minimum_words": 100,
+    "maximum_words": null,
+    "ai_assisted_exclusion_requested": true,
+    "ai_tag_screening": "not possible: no freeform tag column in the input files; AI status is unknown",
+    "ai_optout": "retained for human coding and marked LLM-ineligible only when tag columns are present",
+    "hits": "not used as an eligibility filter; missing and zero-hit works remain in the content sample",
+    "crossover": "rows marked true in is_crossover are excluded when that column is present",
+    "text_work": "rows marked false in is_text_work are excluded when that column is present",
+    "duplicate_ids": "one row per work_id; latest run_timestamp/sampling_date retained"
+  },
+  "design": {
+    "target_per_fandom": 400,
+    "total_target": 1200,
+    "minimum_per_primary_group": 100,
+    "primary_groups": [
+      "M/M",
+      "F/F",
+      "NO_CATEGORY"
+    ],
+    "all_groups": [
+      "M/M",
+      "F/F",
+      "NO_CATEGORY",
+      "F/M",
+      "OTHER_OR_MULTIPLE"
+    ],
+    "seed": 46263551,
+    "allocation": "minimum quota for M/M, F/F, and no-category, then proportional allocation of remaining places across available fandom/category strata",
+    "weights": "eligible population stratum size divided by selected stratum size"
+  },
+  "exclusions": {
+    "nonenglish_or_missing_language": 5974,
+    "non_text_work": 824,
+    "missing_or_short_word_count": 1215,
+    "crossover": 5648
+  },
+  "strata": [
+    {
+      "fandom": "Harry Potter",
+      "category_group": "M/M",
+      "eligible_population_N": 11373,
+      "sample_quota_n": 127,
+      "sampling_fraction": 0.011166798557988218,
+      "sampling_weight": 89.55118110236221
+    },
+    {
+      "fandom": "Harry Potter",
+      "category_group": "F/F",
+      "eligible_population_N": 2337,
+      "sample_quota_n": 106,
+      "sampling_fraction": 0.04535729567821994,
+      "sampling_weight": 22.047169811320753
+    },
+    {
+      "fandom": "Harry Potter",
+      "category_group": "NO_CATEGORY",
+      "eligible_population_N": 10013,
+      "sample_quota_n": 124,
+      "sampling_fraction": 0.01238390092879257,
+      "sampling_weight": 80.75
+    },
+    {
+      "fandom": "Harry Potter",
+      "category_group": "F/M",
+      "eligible_population_N": 13389,
+      "sample_quota_n": 32,
+      "sampling_fraction": 0.00239002165957129,
+      "sampling_weight": 418.40625
+    },
+    {
+      "fandom": "Harry Potter",
+      "category_group": "OTHER_OR_MULTIPLE",
+      "eligible_population_N": 4703,
+      "sample_quota_n": 11,
+      "sampling_fraction": 0.002338932596215182,
+      "sampling_weight": 427.54545454545456
+    },
+    {
+      "fandom": "Arcane",
+      "category_group": "M/M",
+      "eligible_population_N": 1377,
+      "sample_quota_n": 131,
+      "sampling_fraction": 0.09513435003631082,
+      "sampling_weight": 10.511450381679388
+    },
+    {
+      "fandom": "Arcane",
+      "category_group": "F/F",
+      "eligible_population_N": 1500,
+      "sample_quota_n": 134,
+      "sampling_fraction": 0.08933333333333333,
+      "sampling_weight": 11.194029850746269
+    },
+    {
+      "fandom": "Arcane",
+      "category_group": "NO_CATEGORY",
+      "eligible_population_N": 658,
+      "sample_quota_n": 114,
+      "sampling_fraction": 0.17325227963525835,
+      "sampling_weight": 5.771929824561403
+    },
+    {
+      "fandom": "Arcane",
+      "category_group": "F/M",
+      "eligible_population_N": 536,
+      "sample_quota_n": 13,
+      "sampling_fraction": 0.024253731343283583,
+      "sampling_weight": 41.23076923076923
+    },
+    {
+      "fandom": "Arcane",
+      "category_group": "OTHER_OR_MULTIPLE",
+      "eligible_population_N": 351,
+      "sample_quota_n": 8,
+      "sampling_fraction": 0.022792022792022793,
+      "sampling_weight": 43.875
+    },
+    {
+      "fandom": "Avatar",
+      "category_group": "M/M",
+      "eligible_population_N": 826,
+      "sample_quota_n": 115,
+      "sampling_fraction": 0.13922518159806296,
+      "sampling_weight": 7.182608695652174
+    },
+    {
+      "fandom": "Avatar",
+      "category_group": "F/F",
+      "eligible_population_N": 363,
+      "sample_quota_n": 105,
+      "sampling_fraction": 0.2892561983471074,
+      "sampling_weight": 3.4571428571428573
+    },
+    {
+      "fandom": "Avatar",
+      "category_group": "NO_CATEGORY",
+      "eligible_population_N": 1052,
+      "sample_quota_n": 120,
+      "sampling_fraction": 0.11406844106463879,
+      "sampling_weight": 8.766666666666667
+    },
+    {
+      "fandom": "Avatar",
+      "category_group": "F/M",
+      "eligible_population_N": 1617,
+      "sample_quota_n": 33,
+      "sampling_fraction": 0.02040816326530612,
+      "sampling_weight": 49.0
+    },
+    {
+      "fandom": "Avatar",
+      "category_group": "OTHER_OR_MULTIPLE",
+      "eligible_population_N": 1307,
+      "sample_quota_n": 27,
+      "sampling_fraction": 0.020657995409334353,
+      "sampling_weight": 48.407407407407405
+    }
+  ]
+}

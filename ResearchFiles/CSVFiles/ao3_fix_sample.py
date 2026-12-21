@@ -249,11 +249,11 @@ def _require_compatible_checker(module, path):
 
 
 def load_scraper(explicit=None):
-    """Same search as ao3_supply.py: next to this file and up its parents, in V4/ and FanficCode/V4/."""
+    """Same search as ao3_supply.py: next to this file and up its parents, in UsableScripts/ and FanficCode/UsableScripts/."""
     name = "ao3statswithplaywright.py"
     candidates = [Path(explicit)] if explicit else []
     for folder in [Path.cwd(), HERE, *HERE.parents][:6]:
-        candidates += [folder / name, folder / "V4" / name, folder / "FanficCode" / "V4" / name]
+        candidates += [folder / name, folder / "UsableScripts" / name, folder / "FanficCode" / "UsableScripts" / name]
     for p in candidates:
         if p.exists():
             print(f"  Using scraper/browser layer: {p}")
@@ -527,7 +527,10 @@ class StratumStore:
         key = FANDOM_AO3_TAG[fandom]
         if not force and cached and cached.get("tag") == key and self._age_days(cached.get("fetched_at")) <= self.ttl * 10:
             return cached["data"]
-        url = BASE_URL + urllib.parse.urlencode([("commit", "Sort and Filter"), ("page", "1"), ("tag_id", key)])
+        sidebar_params = [("commit", "Sort and Filter"), ("page", "1"), ("tag_id", key)]
+        if CFG.crossover == "exclude":
+            sidebar_params.append(("work_search[crossover]", "F"))
+        url = BASE_URL + urllib.parse.urlencode(sidebar_params)
         html = self.client.get_required(url)
         data = parse_sidebar(html)
         if not any(data.values()):
